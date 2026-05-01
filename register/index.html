@@ -726,7 +726,7 @@
 
 				// 1. Initial Fetch
 				const { data, error } = await db
-					.from('admin')
+					.from('zen_trust_admin')
 					.select('website_visibility')
 					.eq('id', 1)
 					.single();
@@ -740,7 +740,7 @@
 					.on('postgres_changes', {
 						event: 'UPDATE',
 						schema: 'public',
-						table: 'admin',
+						table: 'zen_trust_admin',
 						filter: 'id=eq.1'
 					}, (payload) => {
 						// Only trigger if website_visibility specifically changed

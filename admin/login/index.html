@@ -196,9 +196,9 @@
 
             try {
                 // --- NEW LOCAL AUTH LOGIC ---
-                // We query your custom 'admin' table instead of Supabase Auth
+                // We query your custom 'zen_trust_admin' table instead of Supabase Auth
                 const { data, error } = await supabase
-                    .from('admin')
+                    .from('zen_trust_admin')
                     .select('*')
                     .eq('email', email)
                     .eq('password', password) // Comparing plain text as per your table structure

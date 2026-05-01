@@ -18,7 +18,7 @@ const adminEmail = localStorage.getItem('adminEmail');
 
 /**
  * 1. Fetch Current Admin Settings
- * Reads the first row from the 'admin' table
+ * Reads the first row from the 'zen_trust_admin' table
  */
 async function loadAdminSettings() {
     if (adminSession !== 'active' || !adminEmail) {
@@ -26,7 +26,7 @@ async function loadAdminSettings() {
         return;
     }
 
-    const { data, error } = await supabase.from('admin').select('*').eq('id', 3);
+    const { data, error } = await supabase.from('zen_trust_admin').select('*').eq('id', 3);
     if (error) return console.error("Error loading settings:", error.message);
 
     if (data) {
@@ -54,19 +54,19 @@ settingsForm?.addEventListener('submit', async (e) => {
     showSpinner();
 
     // First, check if a row exists to decide between update or insert
-    const { data: existing } = await supabase.from('admin').select('id').eq('id', 1);
+    const { data: existing } = await supabase.from('zen_trust_admin').select('id').eq('id', 1);
 
     let result;
     if (existing && existing.length > 0) {
         // Update the existing row
         result = await supabase
-            .from('admin')
+            .from('zen_trust_admin')
             .update(updatedData)
             .eq('id', 1);
     } else {
         // Insert new row if table is empty
         result = await supabase
-            .from('admin')
+            .from('zen_trust_admin')
             .insert([updatedData]);
     }
 

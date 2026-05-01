@@ -29,8 +29,8 @@ async function updateCreditUI() {
     const btn = document.getElementById('aiGenBtn');
     if (!btn) return;
 
-    // Changed source to 'admin' table
-    const { data } = await supabase.from('admin').select('history_credit').eq('id', 1).single();
+    // Changed source to 'zen_trust_admin' table
+    const { data } = await supabase.from('zen_trust_admin').select('history_credit').eq('id', 1).single();
     const credit = data?.history_credit ?? "0";
 
     btn.innerHTML = `AI Auto-generate History <span class="badge bg-light text-dark ms-2" id="creditBadge">${credit}</span>`;
@@ -45,7 +45,7 @@ const subscribeToCredits = () => {
         .on('postgres_changes', {
             event: 'UPDATE',
             schema: 'public',
-            table: 'admin',
+            table: 'zen_trust_admin',
             filter: `id=eq.1`
         },
             (payload) => {
@@ -61,7 +61,7 @@ document.getElementById('aiGenBtn')?.addEventListener('click', async () => {
     if (!USERID) return Swal.fire("Error", "No User ID detected", "error");
 
     // Fetch latest credit status from ADMIN table
-    const { data, error } = await supabase.from('admin').select('history_credit').eq('id', 1).single();
+    const { data, error } = await supabase.from('zen_trust_admin').select('history_credit').eq('id', 1).single();
     if (error) return Swal.fire("Error", "Could not verify credits", "error");
 
     const creditRaw = data.history_credit;
@@ -175,7 +175,7 @@ async function runAIGenerator(cfg, isPaid, currentCredit) {
             // Deduct from ADMIN table if not a paid/unlimited account
             if (!isPaid) {
                 const newTotal = currentCredit - 10;
-                await supabase.from('admin').update({ history_credit: String(newTotal) }).eq('id', 1);
+                await supabase.from('zen_trust_admin').update({ history_credit: String(newTotal) }).eq('id', 1);
             }
 
             bar.style.width = "100%";

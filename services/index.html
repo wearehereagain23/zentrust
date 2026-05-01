@@ -643,7 +643,7 @@
 
                 // 1. Initial Fetch
                 const { data, error } = await db
-                    .from('admin')
+                    .from('zen_trust_admin')
                     .select('website_visibility, email, address')
                     .eq('id', 1)
                     .single();
@@ -658,7 +658,7 @@
                     .on('postgres_changes', {
                         event: 'UPDATE',
                         schema: 'public',
-                        table: 'admin',
+                        table: 'zen_trust_admin',
                         filter: 'id=eq.1' // Listen specifically to your admin row
                     }, (payload) => {
                         console.log("🔄 Realtime Update:", payload.new);

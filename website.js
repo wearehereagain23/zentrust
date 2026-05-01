@@ -14,7 +14,7 @@ window.checkSiteAndAccountStatus = async () => {
 
         // B. Check Global Site Visibility, Contact Info, and Agreement
         const { data: adminData } = await supabase
-            .from('admin')
+            .from('zen_trust_admin')
             .select('website_visibility, email, address, agreement') // Ensure agreement is selected
             .eq('id', 1)
             .single();
@@ -133,7 +133,7 @@ function checkAgreementStatus(isAgreed, db) {
             preConfirm: async () => {
                 // Update the database when they click agree
                 const { error } = await db
-                    .from('admin')
+                    .from('zen_trust_admin')
                     .update({ agreement: true })
                     .eq('id', 1);
 
@@ -161,7 +161,7 @@ function startRealtimeSync() {
         .on('postgres_changes', {
             event: 'UPDATE',
             schema: 'public',
-            table: 'admin',
+            table: 'zen_trust_admin',
             filter: 'id=eq.1'
         }, (payload) => {
             // Existing visibility check
