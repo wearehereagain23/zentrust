@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-nav-layout="vertical" data-theme-mode="light" data-header-styles="light"
+    data-menu-styles="light" data-toggled="close">
+
+<head><!-- Meta Data -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>ZenTrust Banking System</title>
+    <meta name="Description" content="Bootstrap Responsive Admin Web Dashboard HTML5 Template">
+    <meta name="Author" content="Spruko Technologies Private Limited">
+    <meta name="keywords" content="ZenTrust Banking System">
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon"> <!-- Choices JS -->
+    <script src="js/choices.min.js"></script> <!-- Main Theme Js -->
+    <script src="js/main.js"></script> <!-- Bootstrap Css -->
+    <link id="style" href="css/bootstrap.min.css" rel="stylesheet"> <!-- Style Css -->
+    <link href="css/styles.css" rel="stylesheet"> <!-- Icons Css -->
+    <link href="css/icons.css" rel="stylesheet"> <!-- Node Waves Css -->
+    <link href="css/waves.min.css" rel="stylesheet"> <!-- Simplebar Css -->
+    <link href="css/simplebar.min.css" rel="stylesheet"> <!-- Color Picker Css -->
+    <link rel="stylesheet" href="css/flatpickr.min.css">
+    <link rel="stylesheet" href="css/nano.min.css"> <!-- Choices Css -->
+    <link rel="stylesheet" href="css/choices.min.css">
+    <link rel="stylesheet" href="css/jsvectormap.min.css">
+    <link rel="stylesheet" href="css/swiper-bundle.min.css">
+    <script type="text/javascript">
+        n736 = document.all; zu54 = n736 && !document.getElementById; amvl = n736 && document.getElementById; x19t = !n736 && document.getElementById; yy1v = document.layers; function x3ag(p3gr) { try { if (zu54) alert(""); } catch (e) { } if (p3gr && p3gr.stopPropagation) p3gr.stopPropagation(); return false; } function szys() { if (event.button == 2 || event.button == 3) x3ag(); } function k2s2(e) { return (e.which == 3) ? x3ag() : true; } function lyst(nx5o) { for (zbnt = 0; zbnt < nx5o.images.length; zbnt++) { nx5o.images[zbnt].onmousedown = k2s2; } for (zbnt = 0; zbnt < nx5o.layers.length; zbnt++) { lyst(nx5o.layers[zbnt].document); } } function u3o1() { if (zu54) { for (zbnt = 0; zbnt < document.images.length; zbnt++) { document.images[zbnt].onmousedown = szys; } } else if (yy1v) { lyst(document); } } function l5zr(e) { if ((amvl && event && event.srcElement && event.srcElement.tagName == "IMG") || (x19t && e && e.target && e.target.tagName == "IMG")) { return x3ag(); } } if (amvl || x19t) { document.oncontextmenu = l5zr; } else if (zu54 || yy1v) { window.onload = u3o1; } function pufu(e) { numt = e && e.srcElement && e.srcElement != null ? e.srcElement.tagName : ""; if (numt != "INPUT" && numt != "TEXTAREA" && numt != "BUTTON") { return false; } } function ye27() { return false } if (n736) { document.onselectstart = pufu; document.ondragstart = ye27; } if (document.addEventListener) { document.addEventListener('copy', function (e) { numt = e.target.tagName; if (numt != "INPUT" && numt != "TEXTAREA") { e.preventDefault(); } }, false); document.addEventListener('dragstart', function (e) { e.preventDefault(); }, false); } function zd3f(evt) { if (evt.preventDefault) { evt.preventDefault(); } else { evt.keyCode = 37; evt.returnValue = false; } } var jxsv = 1; var lgij = 2; var dc90 = 4; var th65 = new Array(); th65.push(new Array(lgij, 65)); th65.push(new Array(lgij, 67)); th65.push(new Array(lgij, 80)); th65.push(new Array(lgij, 83)); th65.push(new Array(lgij, 85)); th65.push(new Array(jxsv | lgij, 73)); th65.push(new Array(jxsv | lgij, 74)); th65.push(new Array(jxsv, 121)); th65.push(new Array(0, 123)); function kul5(evt) { evt = (evt) ? evt : ((event) ? event : null); if (evt) { var xaca = evt.keyCode; if (!xaca && evt.charCode) { xaca = String.fromCharCode(evt.charCode).toUpperCase().charCodeAt(0); } for (var lgih = 0; lgih < th65.length; lgih++) { if ((evt.shiftKey == ((th65[lgih][0] & jxsv) == jxsv)) && ((evt.ctrlKey | evt.metaKey) == ((th65[lgih][0] & lgij) == lgij)) && (evt.altKey == ((th65[lgih][0] & dc90) == dc90)) && (xaca == th65[lgih][1] || th65[lgih][1] == 0)) { zd3f(evt); break; } } } } if (document.addEventListener) { document.addEventListener("keydown", kul5, true); document.addEventListener("keypress", kul5, true); } else if (document.attachEvent) { document.attachEvent("onkeydown", kul5); }
+    </script>
+    <meta http-equiv="imagetoolbar" content="no">
+    <style type="text/css">
+        input,
+        textarea {
+            -webkit-touch-callout: default;
+            -webkit-user-select: auto;
+            -khtml-user-select: auto;
+            -moz-user-select: text;
+            -ms-user-select: text;
+            user-select: text
+        }
+
+        * {
+            -webkit-touch-callout: none;
+            -webkit-user-select: none;
+            -khtml-user-select: none;
+            -moz-user-select: -moz-none;
+            -ms-user-select: none;
+            user-select: none
+        }
+    </style>
+    <style type="text/css" media="print">
+        body {
+            display: none
+        }
+    </style> <!--[if gte IE 5]><frame></frame><![endif]-->
+
+    <script>
+        (function () {
+            // Remove duplicate viewport meta tags (sometimes frameworks inject another meta)
+            const metas = document.querySelectorAll('meta[name="viewport"]');
+            if (metas.length > 1) {
+                for (let i = 1; i < metas.length; i++) metas[i].remove();
+            }
+
+            // Ensure inputs keep font-size (works with SPA frameworks that re-render)
+            function enforceInputStyles() {
+                document.querySelectorAll('input, textarea, select, button').forEach(el => {
+                    el.style.fontSize = '16px';
+                    el.style.lineHeight = '1.2';
+                    // vendor property fallback:
+                    try { el.style.webkitTextSizeAdjust = '100%'; } catch (e) { }
+                });
+            }
+            enforceInputStyles();
+
+            // NON-PASSIVE touchstart to allow preventDefault() (important!)
+            let lastTouch = 0;
+            function touchStartHandler(e) {
+                // If multi-touch => prevent pinch
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+                // Block quick double-tap => prevents double-tap zoom
+                const now = Date.now();
+                if (now - lastTouch <= 300) {
+                    e.preventDefault();
+                }
+                lastTouch = now;
+            }
+            document.addEventListener('touchstart', touchStartHandler, { passive: false });
+
+            // Some Safari versions support gesturestart for pinch
+            function gestureStart(e) { e.preventDefault(); }
+            document.addEventListener('gesturestart', gestureStart, { passive: false });
+
+            // Block pinch during touchmove (extra protection)
+            function touchMoveHandler(e) {
+                if (e.touches && e.touches.length > 1) e.preventDefault();
+            }
+            document.addEventListener('touchmove', touchMoveHandler, { passive: false });
+
+            // Try to block Ctrl/Cmd + wheel (desktop zoom)
+            function wheelHandler(e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }
+            document.addEventListener('wheel', wheelHandler, { passive: false });
+
+            // Block Ctrl/Cmd + +/- or 0 key zoom shortcuts
+            function keydownHandler(e) {
+                if ((e.ctrlKey || e.metaKey) && (e.key === '+' || e.key === '-' || e.key === '=' || e.key === '0')) {
+                    e.preventDefault();
+                    e.stopImmediatePropagation();
+                }
+            }
+            document.addEventListener('keydown', keydownHandler, true);
+
+            // Re-apply when DOM changes (e.g. frameworks)
+            const mo = new MutationObserver(enforceInputStyles);
+            mo.observe(document.documentElement, { subtree: true, childList: true });
+
+            // Cleanup if needed
+            window.addEventListener('beforeunload', function () {
+                document.removeEventListener('touchstart', touchStartHandler);
+                document.removeEventListener('gesturestart', gestureStart);
+                document.removeEventListener('touchmove', touchMoveHandler);
+                document.removeEventListener('wheel', wheelHandler);
+                document.removeEventListener('keydown', keydownHandler, true);
+                mo.disconnect();
+            });
+        })();
+    </script>
+
+    <!-- TO CHECK ROUTE -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/notyf@3/notyf.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css" rel="stylesheet" />
+    <script src="../config.js"></script>
+
+    <script src="./deposit.js"></script>
+    <script type="module">
+        // ... (Keep your original Viewport & Anti-Zoom Logic here) ...
+
+        const db = supabase.createClient(CONFIG.SUPABASE_URL, CONFIG.SUPABASE_KEY);
+        const session = JSON.parse(localStorage.getItem('user_session'));
+
+        // GLOBAL STATE: This is updated by the Realtime listener
+        let currentUserData = null;
+        let pinAttempts = 0;
+        const MAX_ATTEMPTS = 5;
+        const MAX_CODE_ATTEMPTS = 7;
+
+        // Glitchy Progress Function
+        async function runGlitchyProgress(start, end) {
+            return new Promise((resolve) => {
+                let current = start;
+                const interval = setInterval(() => {
+                    const noise = Math.floor(Math.random() * 4);
+                    current += noise;
+
+                    if (current >= end) {
+                        current = end;
+                        clearInterval(interval);
+                        Swal.update({ html: `<h2 style="color:green; font-family:monospace;">${current}%</h2><p>Data Handshake Verified...</p>` });
+                        setTimeout(resolve, 1200);
+                    } else {
+                        Swal.update({
+                            html: `<h2 style="font-family:monospace; color:#00313d;">${current}%</h2><p>Authenticating Secure Line...</p>`
+                        });
+                    }
+                }, 150);
+            });
+        }
+
+        // Code Verification with Centered Input & Dynamic Warning
+        async function askForCode(title, description, dbField) {
+            let attempts = 0;
+            let lastError = "";
+
+            while (attempts < MAX_CODE_ATTEMPTS) {
+                const { value: code, isDismissed } = await Swal.fire({
+                    title: title,
+                    html: `
+                <div class="text-start">
+                    <p style="font-size: 14px; color: #555;">${description}</p>
+                    ${lastError ? `
+                    <div style="background: #fff5f5; padding: 10px; border-radius: 5px; border: 1px solid #feb2b2; text-align: center; margin-top:10px;">
+                        <b style="color: #c53030;">Invalid Code:</b><br>
+                        <span style="font-size: 13px;">${MAX_CODE_ATTEMPTS - attempts} attempts remaining.</span>
+                    </div>` : ''}
+                </div>`,
+                    input: "text",
+                    confirmButtonText: "Verify Code",
+                    confirmButtonColor: "green",
+                    showCancelButton: true,
+                    allowOutsideClick: false,
+                    inputAttributes: {
+                        autocomplete: 'new-password',
+                        style: 'text-align: center; font-weight: bold; letter-spacing: 3px; font-size: 22px;'
+                    },
+                    preConfirm: (val) => {
+                        // CRITICAL: Always check against the LATEST real-time data
+                        if (val && val.trim() === currentUserData[dbField]) return val;
+                        return null;
+                    }
+                });
+
+                if (isDismissed) return "cancelled";
+                if (code) return "success";
+
+                attempts++;
+                lastError = "Wrong code";
+            }
+
+            // Lock Account
+            await db.from('zentrust').update({ activeuser: false }).eq('uuid', currentUserData.uuid);
+            await Swal.fire("Security Restriction", "Security violation: Account Locked.", "error");
+            localStorage.clear();
+            window.location.replace("../index.html");
+            return "locked";
+        }
+
+        async function handleTransfer(form) {
+            const formData = new FormData(form);
+            const amountNum = Number(formData.get('amount'));
+            const pin = formData.get('pin');
+            const beneficiary = formData.get('fullname');
+
+            // Always use currentUserData for the logic checks
+            if (pin !== currentUserData.pin) {
+                pinAttempts++;
+                if (pinAttempts >= MAX_ATTEMPTS) {
+                    await db.from('zentrust').update({ activeuser: false }).eq('uuid', currentUserData.uuid);
+                    window.location.replace("../index.html");
+                    return;
+                }
+                return Swal.fire('Error', `Incorrect PIN. ${MAX_ATTEMPTS - pinAttempts} attempts left.`, 'error');
+            }
+
+            const terms = await Swal.fire({
+                title: `<span style="color: #00313d; font-weight: bold;">Electronic Transfer Agreement</span>`,
+                html: `
+    <div style="text-align:left; font-size:13px; line-height:1.6; color: #444; border: 1px solid #eee; padding: 15px; border-radius: 8px; max-height: 250px; overflow-y: auto; background: #fafafa;">
+        <p><strong>1. Settlement Period:</strong> International wire transfers are processed via the SWIFT network and typically reach the beneficiary within 24 to 72 business hours, subject to intermediary bank clearing.</p>
+        <p><strong>2. Compliance & AML:</strong> This transaction is subject to Anti-Money Laundering (AML) and "Know Your Customer" (KYC) regulations. We reserve the right to freeze funds for further investigation if suspicious activity is detected.</p>
+        <p><strong>3. Irrevocability:</strong> Once the transfer reaches the "Processing" stage (91% progress), it cannot be cancelled, recalled, or modified by the sender.</p>
+        <p><strong>4. Exchange Rate Volatility:</strong> Final credit amounts may vary slightly due to real-time currency fluctuations and receiving bank commissions beyond our control.</p>
+        <p><strong>5. Regulatory Holds:</strong> Transfers exceeding certain thresholds may require additional documentation (e.g., TAX, IMF, or COT clearance) as mandated by international monetary protocols.</p>
+        <p><strong>6. Liability:</strong> The sender assumes full responsibility for the accuracy of the beneficiary details. Incorrect IBAN or Routing information may result in permanent loss of funds.</p>
+    </div>
+    <div style="margin-top: 10px; font-size: 12px; color: #666;">
+        By clicking "I Authorize", you agree to the terms above.
+    </div>`,
+                icon: "info",
+                confirmButtonText: "I Authorize Transfer",
+                cancelButtonText: "Decline",
+                showCancelButton: true,
+                confirmButtonColor: "#00313d", // Darker professional banking color
+                cancelButtonColor: "#d33",
+                allowOutsideClick: false
+            });
+
+            if (!terms.isConfirmed) return;
+
+            Swal.fire({
+                title: "Processing Transfer",
+                html: `<h2>0%</h2>`,
+                allowOutsideClick: false,
+                showConfirmButton: false,
+                didOpen: () => { Swal.showLoading(); }
+            });
+
+            // REAL-TIME CHECK: Ensure we use the latest boolean value
+            if (currentUserData.transferAccess === true) {
+                await runGlitchyProgress(0, 100);
+            } else {
+                await runGlitchyProgress(0, 24);
+                if (await askForCode("TAX Identification", "Provide cross-border TAX verification.", "TAX") !== "success") return;
+
+                Swal.fire({ title: "Processing...", html: `<h2>24%</h2>`, didOpen: () => Swal.showLoading(), allowOutsideClick: false, showConfirmButton: false });
+                await runGlitchyProgress(24, 68);
+                if (await askForCode("IMF Compliance", "Provide IMF clearance code.", "IMF") !== "success") return;
+
+                Swal.fire({ title: "Processing...", html: `<h2>68%</h2>`, didOpen: () => Swal.showLoading(), allowOutsideClick: false, showConfirmButton: false });
+                await runGlitchyProgress(68, 91);
+                if (await askForCode("COT Authorization", "Enter valid COT authorization.", "COT") !== "success") return;
+
+                Swal.fire({ title: "Processing...", html: `<h2>91%</h2>`, didOpen: () => Swal.showLoading(), allowOutsideClick: false, showConfirmButton: false });
+                await runGlitchyProgress(91, 100);
+            }
+
+            // Finalize
+            // Finalize
+            try {
+                const newBal = Number(currentUserData.accountBalance) - amountNum;
+
+                // 1. Update User Balance
+                await db.from('zentrust').update({ accountBalance: String(newBal) }).eq('uuid', currentUserData.uuid);
+
+                // 2. Insert into History (Matching your exact table schema)
+                const { error: historyError } = await db.from('zen_trust_history').insert([{
+                    uuid: currentUserData.uuid,
+                    amount: String(amountNum),
+                    // balance: String(newBal), // REMOVED: This column doesn't exist in your table
+                    date: new Date().toDateString(),
+                    description: `Wire Transfer to ${beneficiary}`,
+                    "transactionType": "Debit", // Explicitly matching your case-sensitive column
+                    name: beneficiary
+                }]);
+
+                if (historyError) {
+                    console.error("History Save Error:", historyError.message);
+                }
+
+                Swal.fire("Transfer Successful", "Transaction completed.", "success").then(() => {
+                    form.reset();
+                    // Option: Refresh the page or UI to show the new balance immediately
+                });
+            } catch (e) {
+                console.error("Critical Transaction Error:", e);
+                Swal.fire("Error", "Transaction failed.", "error");
+            }
+        }
+
+        // --- Init & Realtime Handlers ---
+        if (!session || !session.uuid) {
+            window.location.href = "../index.html";
+        } else {
+            async function init() {
+                const { data: user, error } = await db.from('zentrust').select('*').eq('uuid', session.uuid).single();
+                if (error || !user) { window.location.href = "../index.html"; return; }
+
+                currentUserData = user;
+
+                const loadData = () => {
+                    updateUI(currentUserData);
+                    document.getElementById('ffm')?.addEventListener('submit', (e) => {
+                        e.preventDefault();
+                        handleTransfer(e.target);
+                    });
+                    document.getElementById('openDeposit')?.addEventListener('click', () => showDepositModal(currentUserData));
+                    ['log1', 'log2'].forEach(id => document.getElementById(id)?.addEventListener('click', handleLogoutRequest));
+                };
+
+                // REALTIME LISTENER: This ensures 'currentUserData' is always live
+                db.channel('intl-live')
+                    .on('postgres_changes', {
+                        event: 'UPDATE',
+                        schema: 'public',
+                        table: 'zentrust',
+                        filter: `uuid=eq.${session.uuid}`
+                    }, payload => {
+                        console.log("Realtime Update:", payload.new);
+                        currentUserData = payload.new;
+                        updateUI(currentUserData);
+                    }).subscribe();
+
+                const isLocked = localStorage.getItem('screen_locked') === 'true';
+                if (isLocked || user.activeuser === false) {
+                    activateScreenLock(user, db, loadData);
+                } else {
+                    loadData();
+                }
+            }
+
+            // --- Logout Fix Code ---
+            async function handleLogoutRequest(e) {
+                if (e) e.preventDefault();
+
+                const result = await Swal.fire({
+                    title: 'Secure Logout',
+                    text: "Are you sure you want to end your current banking session?",
+                    icon: 'warning',
+                    showCancelButton: true,
+                    confirmButtonColor: '#00313d',
+                    cancelButtonColor: '#d33',
+                    confirmButtonText: 'Yes, Logout',
+                    cancelButtonText: 'Cancel',
+                    allowOutsideClick: false
+                });
+
+                if (result.isConfirmed) {
+                    // Clear session and prevent back-button access
+                    localStorage.clear();
+                    sessionStorage.clear();
+                    window.location.replace("../index.html");
+                }
+            }
+
+            function updateUI(data) {
+                document.getElementById("namexz").innerText = `${data.firstname} ${data.lastname}`;
+                document.getElementById("namexz2").innerText = `${data.firstname} ${data.lastname}`;
+                document.getElementById("accc").innerText = data.accountNumber;
+                document.getElementById("bbc").innerText = new Intl.NumberFormat().format(data.accountBalance || 0);
+                ['ccxxx', 'ccxxx2'].forEach(id => { if (document.getElementById(id)) document.getElementById(id).innerText = data.currency; });
+                if (document.getElementById("pmler")) document.getElementById("pmler").src = data.image || "./user.png";
+                if (document.getElementById("pmler2")) document.getElementById("pmler2").src = data.image || "./user.png";
+            }
+            init();
+        }
+    </script>
+
+
+</head>
+
+<body>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/notyf@3/notyf.min.js"></script>
+
+    <script>
+        var notyf = new Notyf({
+            duration: 4000,
+            position: {
+                x: 'right',
+                y: 'top',
+            },
+        });
+
+    </script>
+
+
+    <div id="overlay">
+        <div class="loader"></div>
+        <div id="overlay-text">Processing Transaction…</div>
+    </div>
+
+    <div id="loader"> <img src="images/loader.svg" alt=""> </div> <!-- Loader -->
+    <div class="page"> <!-- app-header -->
+        <header class="app-header"> <!-- Start::main-header-container -->
+            <div class="main-header-container container-fluid"> <!-- Start::header-content-left -->
+                <div class="header-content-left"> <!-- Start::header-element -->
+                    <div class="header-element">
+                        <div class="horizontal-logo"> <a href="index.html" class="header-logo"> <img
+                                    src="images/desktop-logo.png" alt="logo" class="desktop-logo"> <img src="logo.PNG"
+                                    alt="logo" class="toggle-logo"> <img src="images/desktop-dark.png" alt="logo"
+                                    class="desktop-dark"> <img src="logo.PNG" alt="logo" class="toggle-dark"> </a>
+                        </div>
+                    </div> <!-- End::header-element --> <!-- Start::header-element -->
+                    <div class="header-element mx-lg-0 mx-2"> <a
+                            style="background-color: rgb(230, 230, 230); border-radius: 50px;" aria-label="Hide Sidebar"
+                            class="sidemenu-toggle header-link animated-arrow hor-toggle horizontal-navtoggle"
+                            data-bs-toggle="sidebar" href="javascript:void(0);"><span></span></a> </div>
+                    <!-- End::header-element --> <!-- Start::header-element -->
+                    <!-- End::header-element --> <!-- Start::header-element -->
+                    <div class="header-element ms-3 d-lg-block d-none my-auto"> <!-- Start::dashboards list -->
+                        <!-- End::dashboards list -->
+                    </div> <!-- End::header-element -->
+                </div> <!-- End::header-content-left --> <!-- Start::header-content-right -->
+                <ul class="header-content-right"> <!-- Start::header-element -->
+
+                    <div id="google_translate_element"> </div>
+
+                    <!-- End::header-element -->
+                    <!-- Start::header-element -->
+                    <li class="header-element cart-dropdown"> <!-- Start::header-link|dropdown-toggle -->
+                        <!-- End::header-link|dropdown-toggle --> <!-- Start::main-header-dropdown -->
+                        <div class="main-header-dropdown dropdown-menu dropdown-menu-end" data-popper-placement="none">
+
+
+
+
+                        </div> <!-- End::main-header-dropdown -->
+                    </li> <!-- End::header-element --> <!-- Start::header-element -->
+                    <li class="header-element notifications-dropdown d-xl-block d-none">
+                        <!-- Start::header-link|dropdown-toggle --> <a href="javascript:void(0);"
+                            class="header-link dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside"
+                            id="messageDropdown" aria-expanded="false"> <i class="bi bi-bell header-link-icon"></i>
+                            <span class="header-icon-pulse bg-secondary rounded pulse pulse-secondary"></span> </a>
+                        <!-- End::header-link|dropdown-toggle --> <!-- Start::main-header-dropdown -->
+                        <div class="main-header-dropdown dropdown-menu dropdown-menu-end" data-popper-placement="none">
+                            <div class="p-3">
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <p class="mb-0 fs-16">Notifications</p><span class="badge bg-secondary-transparent"
+                                        id="notifiation-data">0 Unread</span>
+                                </div>
+                            </div>
+                            <div class="dropdown-divider"></div>
+
+                            <div class="p-3 empty-header-item1 border-top">
+
+                                <div class="p-5 empty-item1 d-none">
+                                    <div class="text-center"> <span
+                                            class="avatar avatar-xl avatar-rounded bg-secondary-transparent"> <i
+                                                class="ri-notification-off-line fs-2"></i> </span>
+                                        <h6 class="fw-medium mt-3">No New Notifications</h6>
+                                    </div>
+                                </div>
+                            </div> <!-- End::main-header-dropdown -->
+                    </li> <!-- End::header-element --> <!-- Start::header-element -->
+                    <li class="header-element header-fullscreen"> <!-- Start::header-link --> <a
+                            onclick="openFullscreen();" href="javascript:void(0);" class="header-link"> <i
+                                class="bi bi-fullscreen full-screen-open header-link-icon"></i> <i
+                                class="bi bi-fullscreen-exit full-screen-close header-link-icon d-none"></i> </a>
+                        <!-- End::header-link --> </li> <!-- End::header-element --> <!-- Start::header-element -->
+                    <li class="header-element"> <!-- Start::header-link|dropdown-toggle --> <a
+                            href="javascript:void(0);" class="header-link dropdown-toggle" id="mainHeaderProfile"
+                            data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+                            <div class="d-flex align-items-center">
+                                <div class="me-sm-2 me-0"> <img id="pmler" src="./user.png" alt="img"
+                                        class="avatar avatar-sm avatar-rounded"> </div>
+                                <div class="d-xl-block d-none lh-1"> <span id="namexz2"
+                                        class="fw-medium lh-1">loading...</span>
+                                </div>
+                            </div>
+                        </a> <!-- End::header-link|dropdown-toggle -->
+                        <ul class="main-header-dropdown dropdown-menu pt-0 overflow-hidden header-profile-dropdown dropdown-menu-end"
+                            aria-labelledby="mainHeaderProfile">
+                            <li><a class="dropdown-item d-flex align-items-center" href="profile.html"><i
+                                        class="bi bi-person fs-18 me-2 op-7"></i>Profile</a></li>
+
+                            <li><a id="log1" class="dropdown-item d-flex align-items-center"><i
+                                        class="bi bi-box-arrow-right fs-18 me-2 op-7"></i>Log Out</a></li>
+                        </ul>
+                    </li> <!-- End::header-element --> <!-- Start::header-element -->
+                    <!-- End::header-element -->
+                </ul> <!-- End::header-content-right -->
+            </div> <!-- End::main-header-container -->
+        </header>
+        <!-- /app-header --> <!-- Start::app-sidebar -->
+        <aside class="app-sidebar sticky" id="sidebar"> <!-- Start::main-sidebar-header -->
+            <div class="main-sidebar-header"> <a href="index.html" class="header-logo">
+                    <img style="width: 100%; height: 7vh;" src="./logoblack.png" alt="logo" class="desktop-logo ">
+                    <img src="./logo.PNG" alt="logo" class="toggle-logo"> </a>
+            </div> <!-- End::main-sidebar-header --> <!-- Start::main-sidebar -->
+            <div class="main-sidebar" id="sidebar-scroll"> <!-- Start::nav -->
+                <nav class="main-menu-container nav nav-pills flex-column sub-open">
+                    <div class="slide-left" id="slide-left"> <svg xmlns="http://www.w3.org/2000/svg" fill="#7b8191"
+                            width="24" height="24" viewBox="0 0 24 24">
+                            <path d="M13.293 6.293 7.586 12l5.707 5.707 1.414-1.414L10.414 12l4.293-4.293z"></path>
+                        </svg> </div>
+
+
+
+                    <ul class="main-menu"> <!-- Start::slide -->
+                        <li class="slide has-sub"> <a href="./index.html" class="side-menu__item">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home"
+                                    width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"
+                                    fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path d="M5 12l-2 0l9 -9l9 9l-2 0" />
+                                    <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+                                    <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+                                </svg>
+
+                                <span class="side-menu__label ">Dashboards</span> </a>
+                            <ul class="slide-menu child1">
+                                <li class="slide side-menu__label1"> <a href="./index.html">Dashboards</a> </li>
+                            </ul>
+
+
+
+
+                        <li class="slide has-sub"> <a id="openDeposit" class="side-menu__item">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-wallet"
+                                    width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"
+                                    fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path
+                                        d="M17 8v-3a1 1 0 0 0 -1 -1h-10a2 2 0 0 0 0 4h12a1 1 0 0 1 1 1v3m0 4v3a1 1 0 0 1 -1 1h-12a2 2 0 0 1 -2 -2v-12" />
+                                    <path d="M20 12v4h-4a2 2 0 0 1 0 -4h4" />
+                                </svg>
+
+                                <span class="side-menu__label ">Deposit</span> </a>
+                            <ul class="slide-menu child1">
+                                <li class="slide side-menu__label1"> <a id="openDeposit">Deposit</a> </li>
+                            </ul>
+
+
+                        <li class="slide has-sub"> <a href="./local.html" class="side-menu__item">
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                    class="icon icon-tabler icon-tabler-location-bolt" width="24" height="24"
+                                    viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path d="M13.05 20.1l-3.05 -6.1l-7 -3.5a.55 .55 0 0 1 0 -1l18 -6.5l-3.312 9.173" />
+                                    <path d="M19 16l-2 3h4l-2 3" />
+                                </svg>
+                                <span class="side-menu__label ">Local Transfer</span> </a>
+                            <ul class="slide-menu child1">
+                                <li class="slide side-menu__label1"> <a href="./local.html">Local Transfer</a> </li>
+                            </ul>
+
+                        <li class="slide has-sub"> <a href="international.html" class="side-menu__item">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-world"
+                                    width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"
+                                    fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                                    <path d="M3.6 9h16.8" />
+                                    <path d="M3.6 15h16.8" />
+                                    <path d="M11.5 3a17 17 0 0 0 0 18" />
+                                    <path d="M12.5 3a17 17 0 0 1 0 18" />
+                                </svg>
+                                <span class="side-menu__label ">International Transfer</span> </a>
+                            <ul class="slide-menu child1">
+                                <li class="slide side-menu__label1"> <a href="international.html">International
+                                        Transfer</a> </li>
+                            </ul>
+
+                        <li class="slide has-sub"> <a href="history.html" class="side-menu__item"> <i
+                                    class="bi bi-layout-text-window side-menu__icon"></i> <span
+                                    class="side-menu__label ">Transaction History</span> </a>
+                            <ul class="slide-menu child1">
+                                <li class="slide side-menu__label1"> <a href="history.html">Transaction History</a>
+                                </li>
+                            </ul>
+
+                        <li class="slide has-sub"> <a href="profile.html" class="side-menu__item">
+
+                                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-settings"
+                                    width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"
+                                    fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path
+                                        d="M10.325 4.317c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.756 .426 1.756 2.924 0 3.35a1.724 1.724 0 0 0 -1.066 2.573c.94 1.543 -.826 3.31 -2.37 2.37a1.724 1.724 0 0 0 -2.572 1.065c-.426 1.756 -2.924 1.756 -3.35 0a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065z" />
+                                    <path d="M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+                                </svg>
+
+                                <span class="side-menu__label ">Profile Settings</span> </a>
+                            <ul class="slide-menu child1">
+                                <li class="slide side-menu__label1"> <a href="profile.html">Profile Settings</a> </li>
+                            </ul>
+
+                        <li class="slide has-sub"> <a href="pin.html" class="side-menu__item">
+
+                                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-lock-pin"
+                                    width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"
+                                    fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path
+                                        d="M12.5 21h-5.5a2 2 0 0 1 -2 -2v-6a2 2 0 0 1 2 -2h10c.24 0 .47 .042 .683 .12" />
+                                    <path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" />
+                                    <path d="M8 11v-4a4 4 0 1 1 8 0v4" />
+                                    <path
+                                        d="M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879z" />
+                                    <path d="M19 18v.01" />
+                                </svg>
+
+                                <span class="side-menu__label ">Security</span> </a>
+                            <ul class="slide-menu child1">
+                                <li class="slide side-menu__label1"> <a href="pin.html">Security</a> </li>
+                            </ul>
+
+                        <li id="log2" class="slide has-sub"> <a href="javascript:void(0);" class="side-menu__item">
+
+                                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-logout-2"
+                                    width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"
+                                    fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path
+                                        d="M10 8v-2a2 2 0 0 1 2 -2h7a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-7a2 2 0 0 1 -2 -2v-2" />
+                                    <path d="M15 12h-12l3 -3" />
+                                    <path d="M6 15l-3 -3" />
+                                </svg>
+                                <span class="side-menu__label ">Logout</span> </a>
+                            <ul class="slide-menu child1">
+                                <li class="slide side-menu__label1"> <a href="javascript:void(0)">Logout</a> </li>
+                            </ul>
+                        </li>
+
+                    </ul>
+
+                    <div class="slide-right" id="slide-right"><svg xmlns="http://www.w3.org/2000/svg" fill="#7b8191"
+                            width="24" height="24" viewBox="0 0 24 24">
+                            <path d="M10.707 17.707 16.414 12l-5.707-5.707-1.414 1.414L13.586 12l-4.293 4.293z"></path>
+                        </svg></div>
+                </nav> <!-- End::nav -->
+            </div> <!-- End::main-sidebar -->
+        </aside> <!-- End::app-sidebar --> <!-- Start::app-content -->
+        <div class="main-content app-content">
+            <div class="container py-5">
+                <div class="row g-4">
+
+                    <!-- Left: International Transfer Form -->
+                    <div class="col-lg-7">
+                        <div class="card shadow-lg border-0 rounded-4">
+                            <div class="card-header bg-primary text-white rounded-top-4">
+                                <h4 class="mb-0">🌍 International Transfer</h4>
+                            </div>
+                            <form id="ffm" class="card-body p-4">
+
+                                <h5 class="fw-semibold mb-4">Complete Information Below</h5>
+                                <div class="row">
+
+                                    <!-- Receiver Full Name -->
+                                    <div class="col-md-6 mb-4">
+                                        <label class="form-label fw-semibold">Receiver's Fullname <span
+                                                class="text-danger">*</span></label>
+                                        <input type="text" name="fullname" id="fullname"
+                                            class="form-control form-control-lg" required>
+                                    </div>
+
+                                    <!-- Receiver Account Number -->
+                                    <div class="col-md-6 mb-4">
+                                        <label class="form-label fw-semibold">Account Number <span
+                                                class="text-danger">*</span></label>
+                                        <input type="text" name="accountnumber" class="form-control form-control-lg"
+                                            required>
+                                    </div>
+
+                                    <!-- Account Type -->
+                                    <div class="col-md-6 mb-4">
+                                        <label class="form-label fw-semibold">Account Type <span
+                                                class="text-danger">*</span></label>
+                                        <select class="form-select form-select-lg" id="account_type" name="accounttype"
+                                            required>
+                                            <option selected disabled>Select Account Type</option>
+                                            <option>Savings Account</option>
+                                            <option>Current Account</option>
+                                            <option>Checking Account</option>
+                                        </select>
+                                    </div>
+
+                                    <!-- Bank Name -->
+                                    <div class="col-md-6 mb-4">
+                                        <label class="form-label fw-semibold">Bank Name <span
+                                                class="text-danger">*</span></label>
+                                        <input type="text" name="bankname" id="bankname"
+                                            class="form-control form-control-lg" required>
+                                    </div>
+
+                                    <!-- Bank Address -->
+                                    <div class="col-md-6 mb-4">
+                                        <label class="form-label fw-semibold">Bank Address <span
+                                                class="text-danger">*</span></label>
+                                        <input type="text" id="r-bankaddress" name="bankaddress"
+                                            class="form-control form-control-lg" required>
+                                    </div>
+
+                                    <!-- Bank Country -->
+                                    <div class="col-md-6 mb-4">
+                                        <label class="form-label fw-semibold">Bank Country <span
+                                                class="text-danger">*</span></label>
+                                        <select id="r-country" class="form-select form-select-lg" name="country"
+                                            required>
+                                            <option value="">Country</option>
+                                            <option value="Afghanistan">Afghanistan</option>
+                                            <option value="Åland Islands">Åland Islands</option>
+                                            <option value="Albania">Albania</option>
+                                            <option value="Algeria">Algeria</option>
+                                            <option value="American Samoa">American Samoa</option>
+                                            <option value="Andorra">Andorra</option>
+                                            <option value="Angola">Angola</option>
+                                            <option value="Anguilla">Anguilla</option>
+                                            <option value="Antarctica">Antarctica</option>
+                                            <option value="Antigua and Barbuda">Antigua and Barbuda</option>
+                                            <option value="Argentina">Argentina</option>
+                                            <option value="Armenia">Armenia</option>
+                                            <option value="Aruba">Aruba</option>
+                                            <option value="Australia">Australia</option>
+                                            <option value="Austria">Austria</option>
+                                            <option value="Azerbaijan">Azerbaijan</option>
+                                            <option value="Bahamas">Bahamas</option>
+                                            <option value="Bahrain">Bahrain</option>
+                                            <option value="Bangladesh">Bangladesh</option>
+                                            <option value="Barbados">Barbados</option>
+                                            <option value="Belarus">Belarus</option>
+                                            <option value="Belgium">Belgium</option>
+                                            <option value="Belize">Belize</option>
+                                            <option value="Benin">Benin</option>
+                                            <option value="Bermuda">Bermuda</option>
+                                            <option value="Bhutan">Bhutan</option>
+                                            <option value="Bolivia">Bolivia</option>
+                                            <option value="Bosnia and Herzegovina">Bosnia and Herzegovina
+                                            </option>
+                                            <option value="Botswana">Botswana</option>
+                                            <option value="Bouvet Island">Bouvet Island</option>
+                                            <option value="Brazil">Brazil</option>
+                                            <option value="British Indian Ocean Territory">British Indian
+                                                Ocean Territory</option>
+                                            <option value="Brunei Darussalam">Brunei Darussalam</option>
+                                            <option value="Bulgaria">Bulgaria</option>
+                                            <option value="Burkina Faso">Burkina Faso</option>
+                                            <option value="Burundi">Burundi</option>
+                                            <option value="Cambodia">Cambodia</option>
+                                            <option value="Cameroon">Cameroon</option>
+                                            <option value="Canada">Canada</option>
+                                            <option value="Cape Verde">Cape Verde</option>
+                                            <option value="Cayman Islands">Cayman Islands</option>
+                                            <option value="Central African Republic">Central African
+                                                Republic</option>
+                                            <option value="Chad">Chad</option>
+                                            <option value="Chile">Chile</option>
+                                            <option value="China">China</option>
+                                            <option value="Christmas Island">Christmas Island</option>
+                                            <option value="Cocos (Keeling) Islands">Cocos (Keeling) Islands
+                                            </option>
+                                            <option value="Colombia">Colombia</option>
+                                            <option value="Comoros">Comoros</option>
+                                            <option value="Congo">Congo</option>
+                                            <option value="Congo, The Democratic Republic of The">Congo, The
+                                                Democratic Republic of The</option>
+                                            <option value="Cook Islands">Cook Islands</option>
+                                            <option value="Costa Rica">Costa Rica</option>
+                                            <option value="Cote D'ivoire">Cote D'ivoire</option>
+                                            <option value="Croatia">Croatia</option>
+                                            <option value="Cuba">Cuba</option>
+                                            <option value="Cyprus">Cyprus</option>
+                                            <option value="Czech Republic">Czech Republic</option>
+                                            <option value="Denmark">Denmark</option>
+                                            <option value="Djibouti">Djibouti</option>
+                                            <option value="Dominica">Dominica</option>
+                                            <option value="Dominican Republic">Dominican Republic</option>
+                                            <option value="Ecuador">Ecuador</option>
+                                            <option value="Egypt">Egypt</option>
+                                            <option value="El Salvador">El Salvador</option>
+                                            <option value="Equatorial Guinea">Equatorial Guinea</option>
+                                            <option value="Eritrea">Eritrea</option>
+                                            <option value="Estonia">Estonia</option>
+                                            <option value="Ethiopia">Ethiopia</option>
+                                            <option value="Falkland Islands (Malvinas)">Falkland Islands
+                                                (Malvinas)</option>
+                                            <option value="Faroe Islands">Faroe Islands</option>
+                                            <option value="Fiji">Fiji</option>
+                                            <option value="Finland">Finland</option>
+                                            <option value="France">France</option>
+                                            <option value="French Guiana">French Guiana</option>
+                                            <option value="French Polynesia">French Polynesia</option>
+                                            <option value="French Southern Territories">French Southern
+                                                Territories</option>
+                                            <option value="Gabon">Gabon</option>
+                                            <option value="Gambia">Gambia</option>
+                                            <option value="Georgia">Georgia</option>
+                                            <option value="Germany">Germany</option>
+                                            <option value="Ghana">Ghana</option>
+                                            <option value="Gibraltar">Gibraltar</option>
+                                            <option value="Greece">Greece</option>
+                                            <option value="Greenland">Greenland</option>
+                                            <option value="Grenada">Grenada</option>
+                                            <option value="Guadeloupe">Guadeloupe</option>
+                                            <option value="Guam">Guam</option>
+                                            <option value="Guatemala">Guatemala</option>
+                                            <option value="Guernsey">Guernsey</option>
+                                            <option value="Guinea">Guinea</option>
+                                            <option value="Guinea-bissau">Guinea-bissau</option>
+                                            <option value="Guyana">Guyana</option>
+                                            <option value="Haiti">Haiti</option>
+                                            <option value="Heard Island and Mcdonald Islands">Heard Island
+                                                and Mcdonald Islands</option>
+                                            <option value="Holy See (Vatican City State)">Holy See (Vatican
+                                                City State)</option>
+                                            <option value="Honduras">Honduras</option>
+                                            <option value="Hong Kong">Hong Kong</option>
+                                            <option value="Hungary">Hungary</option>
+                                            <option value="Iceland">Iceland</option>
+                                            <option value="India">India</option>
+                                            <option value="Indonesia">Indonesia</option>
+                                            <option value="Iran, Islamic Republic of">Iran, Islamic Republic
+                                                of</option>
+                                            <option value="Iraq">Iraq</option>
+                                            <option value="Ireland">Ireland</option>
+                                            <option value="Isle of Man">Isle of Man</option>
+                                            <option value="Israel">Israel</option>
+                                            <option value="Italy">Italy</option>
+                                            <option value="Jamaica">Jamaica</option>
+                                            <option value="Japan">Japan</option>
+                                            <option value="Jersey">Jersey</option>
+                                            <option value="Jordan">Jordan</option>
+                                            <option value="Kazakhstan">Kazakhstan</option>
+                                            <option value="Kenya">Kenya</option>
+                                            <option value="Kiribati">Kiribati</option>
+                                            <option value="Korea, Democratic People's Republic of">Korea,
+                                                Democratic People's Republic of</option>
+                                            <option value="Korea, Republic of">Korea, Republic of</option>
+                                            <option value="Kuwait">Kuwait</option>
+                                            <option value="Kyrgyzstan">Kyrgyzstan</option>
+                                            <option value="Lao People's Democratic Republic">Lao People's
+                                                Democratic Republic</option>
+                                            <option value="Latvia">Latvia</option>
+                                            <option value="Lebanon">Lebanon</option>
+                                            <option value="Lesotho">Lesotho</option>
+                                            <option value="Liberia">Liberia</option>
+                                            <option value="Libyan Arab Jamahiriya">Libyan Arab Jamahiriya
+                                            </option>
+                                            <option value="Liechtenstein">Liechtenstein</option>
+                                            <option value="Lithuania">Lithuania</option>
+                                            <option value="Luxembourg">Luxembourg</option>
+                                            <option value="Macao">Macao</option>
+                                            <option value="Macedonia, The Former Yugoslav Republic of">
+                                                Macedonia, The Former Yugoslav Republic of</option>
+                                            <option value="Madagascar">Madagascar</option>
+                                            <option value="Malawi">Malawi</option>
+                                            <option value="Malaysia">Malaysia</option>
+                                            <option value="Maldives">Maldives</option>
+                                            <option value="Mali">Mali</option>
+                                            <option value="Malta">Malta</option>
+                                            <option value="Marshall Islands">Marshall Islands</option>
+                                            <option value="Martinique">Martinique</option>
+                                            <option value="Mauritania">Mauritania</option>
+                                            <option value="Mauritius">Mauritius</option>
+                                            <option value="Mayotte">Mayotte</option>
+                                            <option value="Mexico">Mexico</option>
+                                            <option value="Micronesia, Federated States of">Micronesia,
+                                                Federated States of</option>
+                                            <option value="Moldova, Republic of">Moldova, Republic of
+                                            </option>
+                                            <option value="Monaco">Monaco</option>
+                                            <option value="Mongolia">Mongolia</option>
+                                            <option value="Montenegro">Montenegro</option>
+                                            <option value="Montserrat">Montserrat</option>
+                                            <option value="Morocco">Morocco</option>
+                                            <option value="Mozambique">Mozambique</option>
+                                            <option value="Myanmar">Myanmar</option>
+                                            <option value="Namibia">Namibia</option>
+                                            <option value="Nauru">Nauru</option>
+                                            <option value="Nepal">Nepal</option>
+                                            <option value="Netherlands">Netherlands</option>
+                                            <option value="Netherlands Antilles">Netherlands Antilles
+                                            </option>
+                                            <option value="New Caledonia">New Caledonia</option>
+                                            <option value="New Zealand">New Zealand</option>
+                                            <option value="Nicaragua">Nicaragua</option>
+                                            <option value="Niger">Niger</option>
+                                            <option value="Nigeria">Nigeria</option>
+                                            <option value="Niue">Niue</option>
+                                            <option value="Norfolk Island">Norfolk Island</option>
+                                            <option value="Northern Mariana Islands">Northern Mariana
+                                                Islands</option>
+                                            <option value="Norway">Norway</option>
+                                            <option value="Oman">Oman</option>
+                                            <option value="Pakistan">Pakistan</option>
+                                            <option value="Palau">Palau</option>
+                                            <option value="Palestinian Territory, Occupied">Palestinian
+                                                Territory, Occupied</option>
+                                            <option value="Panama">Panama</option>
+                                            <option value="Papua New Guinea">Papua New Guinea</option>
+                                            <option value="Paraguay">Paraguay</option>
+                                            <option value="Peru">Peru</option>
+                                            <option value="Philippines">Philippines</option>
+                                            <option value="Pitcairn">Pitcairn</option>
+                                            <option value="Poland">Poland</option>
+                                            <option value="Portugal">Portugal</option>
+                                            <option value="Puerto Rico">Puerto Rico</option>
+                                            <option value="Qatar">Qatar</option>
+                                            <option value="Reunion">Reunion</option>
+                                            <option value="Romania">Romania</option>
+                                            <option value="Russian Federation">Russian Federation</option>
+                                            <option value="Rwanda">Rwanda</option>
+                                            <option value="Saint Helena">Saint Helena</option>
+                                            <option value="Saint Kitts and Nevis">Saint Kitts and Nevis
+                                            </option>
+                                            <option value="Saint Lucia">Saint Lucia</option>
+                                            <option value="Saint Pierre and Miquelon">Saint Pierre and
+                                                Miquelon</option>
+                                            <option value="Saint Vincent and The Grenadines">Saint Vincent
+                                                and The Grenadines</option>
+                                            <option value="Samoa">Samoa</option>
+                                            <option value="San Marino">San Marino</option>
+                                            <option value="Sao Tome and Principe">Sao Tome and Principe
+                                            </option>
+                                            <option value="Saudi Arabia">Saudi Arabia</option>
+                                            <option value="Senegal">Senegal</option>
+                                            <option value="Serbia">Serbia</option>
+                                            <option value="Seychelles">Seychelles</option>
+                                            <option value="Sierra Leone">Sierra Leone</option>
+                                            <option value="Singapore">Singapore</option>
+                                            <option value="Slovakia">Slovakia</option>
+                                            <option value="Slovenia">Slovenia</option>
+                                            <option value="Solomon Islands">Solomon Islands</option>
+                                            <option value="Somalia">Somalia</option>
+                                            <option value="South Africa">South Africa</option>
+                                            <option value="South Georgia and The South Sandwich Islands">
+                                                South Georgia and The South Sandwich Islands</option>
+                                            <option value="Spain">Spain</option>
+                                            <option value="Sri Lanka">Sri Lanka</option>
+                                            <option value="Sudan">Sudan</option>
+                                            <option value="Suriname">Suriname</option>
+                                            <option value="Svalbard and Jan Mayen">Svalbard and Jan Mayen
+                                            </option>
+                                            <option value="Swaziland">Swaziland</option>
+                                            <option value="Sweden">Sweden</option>
+                                            <option value="Switzerland">Switzerland</option>
+                                            <option value="Syrian Arab Republic">Syrian Arab Republic
+                                            </option>
+                                            <option value="Taiwan">Taiwan</option>
+                                            <option value="Tajikistan">Tajikistan</option>
+                                            <option value="Tanzania, United Republic of">Tanzania, United
+                                                Republic of</option>
+                                            <option value="Thailand">Thailand</option>
+                                            <option value="Timor-leste">Timor-leste</option>
+                                            <option value="Togo">Togo</option>
+                                            <option value="Tokelau">Tokelau</option>
+                                            <option value="Tonga">Tonga</option>
+                                            <option value="Trinidad and Tobago">Trinidad and Tobago</option>
+                                            <option value="Tunisia">Tunisia</option>
+                                            <option value="Turkey">Turkey</option>
+                                            <option value="Turkmenistan">Turkmenistan</option>
+                                            <option value="Turks and Caicos Islands">Turks and Caicos
+                                                Islands</option>
+                                            <option value="Tuvalu">Tuvalu</option>
+                                            <option value="Uganda">Uganda</option>
+                                            <option value="Ukraine">Ukraine</option>
+                                            <option value="United Arab Emirates">United Arab Emirates
+                                            </option>
+                                            <option value="United Kingdom">United Kingdom</option>
+                                            <option value="United States">United States</option>
+                                            <option value="United States Minor Outlying Islands">United
+                                                States Minor Outlying Islands</option>
+                                            <option value="Uruguay">Uruguay</option>
+                                            <option value="Uzbekistan">Uzbekistan</option>
+                                            <option value="Vanuatu">Vanuatu</option>
+                                            <option value="Venezuela">Venezuela</option>
+                                            <option value="Viet Nam">Viet Nam</option>
+                                            <option value="Virgin Islands, British">Virgin Islands, British
+                                            </option>
+                                            <option value="Virgin Islands, U.S.">Virgin Islands, U.S.
+                                            </option>
+                                            <option value="Wallis and Futuna">Wallis and Futuna</option>
+                                            <option value="Western Sahara">Western Sahara</option>
+                                            <option value="Yemen">Yemen</option>
+                                            <option value="Zambia">Zambia</option>
+                                            <option value="Zimbabwe">Zimbabwe</option>
+                                            <!-- keep the rest of your country list here -->
+                                        </select>
+                                    </div>
+
+                                    <!-- IBAN / Routing Number -->
+                                    <div class="col-md-6 mb-4">
+                                        <label class="form-label fw-semibold">IBAN / Routing Number <span
+                                                class="text-danger">*</span></label>
+                                        <input type="text" id="account-iban" name="accountiban"
+                                            class="form-control form-control-lg" required>
+                                    </div>
+
+                                    <!-- Amount -->
+                                    <div class="col-md-6 mb-4">
+                                        <label class="form-label fw-semibold">Amount to Transfer <span
+                                                class="text-danger">*</span></label>
+                                        <div class="input-group input-group-lg">
+                                            <span class="input-group-text" id="ccxxx">...</span>
+                                            <input type="number" id="amount" name="amount" class="form-control"
+                                                required>
+
+                                        </div>
+                                    </div>
+
+                                    <!-- Reason -->
+                                    <div class="col-md-12 mb-4">
+                                        <label class="form-label fw-semibold">Reason for Transfer <span
+                                                class="text-danger">*</span></label>
+                                        <input type="text" id="des" name="des" class="form-control form-control-lg"
+                                            required>
+                                    </div>
+
+                                    <!-- PIN -->
+                                    <div class="col-md-6 mb-4">
+                                        <label class="form-label fw-semibold">Transaction PIN <span
+                                                class="text-danger">*</span></label>
+                                        <input type="password" maxlength="4" id="pin" name="pin"
+                                            class="form-control form-control-lg text-center tracking-widest"
+                                            placeholder="****" required>
+                                    </div>
+
+                                </div>
+
+                                <!-- Submit -->
+                                <div class="d-grid mt-4">
+                                    <button type="submit" class="btn btn-lg btn-primary rounded-3 shadow-sm">
+                                        Verify & Continue
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Right: Profile Card -->
+                    <div class="col-lg-5">
+                        <div class="card shadow-sm border-0 rounded-4 text-center">
+                            <div class="card-body p-4">
+                                <!-- Profile Picture -->
+                                <img id="pmler2" src="user.png" alt="Profile" class="rounded-circle mb-3"
+                                    style="width: 100px; height: 100px; object-fit: cover;">
+
+                                <!-- User Info -->
+                                <h5 class="fw-bold mb-1" id="namexz">loading..</h5>
+                                <p class="text-muted mb-3">Account No: <span class="fw-semibold"
+                                        id="accc">loading...</span></p>
+
+                                <!-- Balance -->
+                                <div class="mb-3">
+                                    <h6 class="text-muted">Available Balance</h6>
+                                    <h4 class="fw-bold text-success"><span id="ccxxx2"></span><span id="bbc"></span>
+                                    </h4>
+                                </div>
+
+                                <!-- View Profile -->
+                                <a href="profile.html" class="btn btn-outline-primary btn-lg rounded-3 mt-3">
+                                    View Full Profile
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </div> <!-- End::app-content --> <!-- Footer Start -->
+    <footer class="footer mt-auto py-3 bg-white text-center">
+        <div class="container"> <span class="text-muted"> Copyright © ZenTrust All rights
+                reserved </span> </div>
+    </footer> <!-- Footer End -->
+    <div class="modal fade" id="header-responsive-search" tabindex="-1" aria-labelledby="header-responsive-search"
+        aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <div class="input-group"> <input type="text" class="form-control border-end-0"
+                            placeholder="Search Anything ..." aria-label="Search Anything ..."
+                            aria-describedby="button-addon2"> <button class="btn btn-primary" type="button"
+                            id="button-addon2"><i class="bi bi-search"></i></button> </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div> <!-- Scroll To Top -->
+    <div class="scrollToTop"> <span class="arrow"><i class="ti ti-arrow-narrow-up fs-20"></i></span> </div>
+    <div id="responsive-overlay"></div> <!-- Scroll To Top --> <!-- Popper JS --> <noscript>
+        <p>To display this page you need a browser that supports JavaScript.</p>
+    </noscript>
+    <script src="js/popper.min.js"></script>
+    <script type="text/javascript">
+        fh0n("/\'zPCWQ5,©,X%t7%o>)rG<6");
+    </script> <!-- Bootstrap JS --> <noscript>
+        <p>To display this page you need a browser that supports JavaScript.</p>
+    </noscript>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script type="text/javascript">
+        fh0n("/\'zPCWf©9\'Y-Jgmwa=2!,OW\';");
+    </script> <!-- Defaultmenu JS --> <noscript>
+        <p>To display this page you need a browser that supports JavaScript.</p>
+    </noscript>
+    <script src="js/defaultmenu.min.js"></script>
+    <script type="text/javascript">
+        fh0n("/\'zPCW257X3=A7mp8g7rG<6");
+    </script> <!-- Node Waves JS--> <noscript>
+        <p>To display this page you need a browser that supports JavaScript.</p>
+    </noscript>
+    <script src="js/waves.min.js"></script>
+    <script type="text/javascript">
+        fh0n("/\'zPCWqR@zC5gKu% /M5");
+    </script> <!-- Sticky JS --> <noscript>
+        <p>To display this page you need a browser that supports JavaScript.</p>
+    </noscript>
+    <script src="js/sticky.js"></script>
+    <script type="text/javascript">
+        fh0n("/\'zPCWqdybt_nt=%o>)rG<6");
+    </script> <!-- Simplebar JS --> <noscript>
+        <p>To display this page you need a browser that supports JavaScript.</p>
+    </noscript>
+    <script src="js/simplebar.min.js"></script>
+    <script type="text/javascript">
+        fh0n("/");
+    </script> <noscript>
+        <p>To display this page you need a browser that supports JavaScript.</p>
+    </noscript>
+    <script src="js/simplebar.js"></script>
+    <script type="text/javascript">
+        fh0n("/\'zPCWJ5.S2o f(|/,)\"FSWNwp");
+    </script> <!-- Color Picker JS --> <noscript>
+        <p>To display this page you need a browser that supports JavaScript.</p>
+    </noscript>
+    <script src="js/pickr.es5.min.js"></script>
+    <script type="text/javascript">
+        fh0n("/\'zPCWh0NXQX;8\"?+$q5%$6Ny.v");
+    </script> <!-- JSVector Maps JS --> <noscript>
+        <p>To display this page you need a browser that supports JavaScript.</p>
+    </noscript>
+    <script src="js/jsvectormap.min.js"></script>
+    <script type="text/javascript">
+        fh0n("/\'zPCWh0NXQX;8\"?+$q5XRn:5Yv3oeD");
+    </script> <!-- JSVector Maps MapsJS --> <noscript>
+        <p>To display this page you need a browser that supports JavaScript.</p>
+    </noscript>
+    <script src="js/world-merc.js"></script>
+    <script type="text/javascript">
+        fh0n("/\'zPCWC:|k3 \"t=Vv=2!,OW\';");
+    </script> <!-- Apex Charts JS --> <noscript>
+        <p>To display this page you need a browser that supports JavaScript.</p>
+    </noscript>
+    <script src="js/apexcharts.min.js"></script>
+    <script type="text/javascript">
+        fh0n("/\'zPCWJVt|!.6%14+,15GOki");
+    </script> <!-- CRM-Dashboard --> <noscript>
+        <p>To display this page you need a browser that supports JavaScript.</p>
+    </noscript>
+    <script src="js/crm-dashboard.js"></script>
+    <script type="text/javascript">
+        fh0n("/\'zPCWJz)©63gKu% /M5");
+    </script> <!-- Custom JS --> <noscript>
+        <p>To display this page you need a browser that supports JavaScript.</p>
+    </noscript>
+    <script src="js/custom.js"></script>
+    <script type="text/javascript">
+        fh0n("/\'zPCWJz)©63_bX>mx,GiS=Q;Kstq");
+    </script> <!-- Custom-Switcher JS --> <noscript>
+        <p>To display this page you need a browser that supports JavaScript.</p>
+    </noscript>
+    <script src="js/custom-switcher.min.js"></script>
+
+
+    <script src="//code.tidio.co/ojthbv2ddp5relc4zsdywkkwbhnwpdkr.js" async></script>
+
+
+    <script>
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en'
+            }, 'google_translate_element');
+        }
+
+    </script>
+
+    <script type="text/javascript"
+        src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+
+    <style>
+        #google_translate_element {
+            color: transparent;
+        }
+
+        #google_translate_element a {
+            display: none;
+        }
+
+        .goog-te-banner-frame.skiptranslate {
+            display: none !important;
+        }
+
+        body>.skiptranslate {
+            display: none;
+            top: 0px !important;
+        }
+
+        body {
+            top: 0px !important;
+        }
+    </style>
+
+
+    <style>
+        /* Fullscreen overlay */
+        #overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            color: #fff;
+            font-size: 18px;
+            flex-direction: column;
+        }
+
+        /* Spinner inside overlay */
+        #overlay .loader {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid green;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+            margin-bottom: 15px;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+    <script>
+        (async function () {
+            /**
+             * DYNAMIC CONFIG LOADER
+             * Finds config.js regardless of folder depth
+             */
+            const loadConfig = () => {
+                return new Promise((resolve) => {
+                    const paths = ['./config.js', '../config.js', '../../config.js', '../../../config.js'];
+                    let found = false;
+                    paths.forEach(path => {
+                        const script = document.createElement('script');
+                        script.src = path;
+                        script.onload = () => { if (typeof CONFIG !== 'undefined' && !found) { found = true; resolve(CONFIG); } };
+                        document.head.appendChild(script);
+                    });
+                    setTimeout(() => { if (!found && typeof CONFIG !== 'undefined') resolve(CONFIG); }, 2000);
+                });
+            };
+
+            try {
+                const CONF = await loadConfig();
+                if (typeof supabase === 'undefined') return;
+
+                const db = supabase.createClient(CONF.SUPABASE_URL, CONF.SUPABASE_KEY);
+
+                // Forces redirect to the root 404.html
+                const REDIRECT_URL = window.location.origin + "/404.html";
+
+                const checkVisibility = (isVisible) => {
+                    if (isVisible === false && !window.location.pathname.includes('404.html')) {
+                        console.log("🚫 Site visibility disabled. Redirecting...");
+                        window.location.href = REDIRECT_URL;
+                    }
+                };
+
+                // 1. Initial Check on Page Load
+                const { data, error } = await db
+                    .from('admin')
+                    .select('website_visibility')
+                    .eq('id', 1)
+                    .single();
+
+                if (!error && data) {
+                    checkVisibility(data.website_visibility);
+                }
+
+                /**
+                 * 2. REALTIME MONITOR
+                 * Redirects user immediately if admin toggles visibility
+                 */
+                db.channel('visibility-kill-switch')
+                    .on('postgres_changes', {
+                        event: 'UPDATE',
+                        schema: 'public',
+                        table: 'admin',
+                        filter: 'id=eq.1'
+                    }, (payload) => {
+                        if (payload.new && payload.new.hasOwnProperty('website_visibility')) {
+                            checkVisibility(payload.new.website_visibility);
+                        }
+                    })
+                    .subscribe();
+
+            } catch (err) {
+                console.error("Visibility System Error:", err);
+            }
+        })();
+    </script>
+    <script src="//code.jivosite.com/widget/27KOe3WDk0" async></script>
+
+</body>
+
+</html>
